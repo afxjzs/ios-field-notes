@@ -1,0 +1,11 @@
+# Copy to private/sensitive-patterns.txt (git-ignored). One value per line, matched as a fixed
+# string, case-insensitively. Lines starting with # and blank lines are ignored.
+# check-sensitive.sh refuses to run, blocking the commit, if the real file is missing or empty.
+#
+# Put here: device UDIDs and CoreDevice ids, your Team ID, device names, your email addresses,
+# your real name if you want it out of commit text, App Store Connect key ids, private hostnames.
+#
+# Examples (replace these; they are invented):
+00000000-0000000000000000
+ABCDE12345
+My iPhone

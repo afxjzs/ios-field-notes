@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Blocks a commit message that contains a listed personal value.
+exec "$(git rev-parse --show-toplevel)/scripts/check-sensitive.sh" --file "$1"
